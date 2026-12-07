@@ -2,9 +2,6 @@ package citizen;
 
 import java.time.LocalDateTime;
 
-/**
- * Feedback Entity: Citizen rating and remarks for a resolved issue.
- */
 public class Feedback {
     private String id;
     private String issueId;
