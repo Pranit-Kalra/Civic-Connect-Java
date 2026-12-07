@@ -12,14 +12,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * ============================================================================
- * CLASS: CitizenModule
- * ============================================================================
- * Handles citizen registration, issue reporting, status tracking, resolution
- * history review, feedback submission, and profile management.
- * Demonstrates: Exception handling, input validation, collections usage, and OOP.
- */
 public class CitizenModule {
     private static final DateTimeFormatter DTF = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
 
@@ -296,7 +288,7 @@ public class CitizenModule {
     }
 
     private static void viewProfile(Scanner sc, Citizen citizen) {
-        // Polymorphic profile display
+        
         citizen.displayProfile();
         System.out.print("  Update phone or address? (y/N): ");
         if ("y".equalsIgnoreCase(sc.nextLine().trim())) {
