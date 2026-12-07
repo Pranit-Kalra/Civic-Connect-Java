@@ -3,9 +3,6 @@ package citizen;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
-/**
- * Citizen Entity: Represents a registered municipal resident.
- */
 public class Citizen {
     private String id;
     private String name;
